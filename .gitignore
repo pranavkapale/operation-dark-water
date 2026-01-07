@@ -1,0 +1,39 @@
+# Scala / sbt
+target/
+project/target/
+project/project/target/
+.bloop/
+.metals/
+.sbt/
+*.class
+*.jar
+!.sbtopts
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+pip-log.txt
+pip-delete-this-directory.txt
+.venv
+.env
+*.ipynb_checkpoints
+
+# Project Specific
+kepler_map.html
+spark-warehouse/
+metastore_db/
+derby.log
+infrastructure/spark/work-dir/
+
+# OS / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db

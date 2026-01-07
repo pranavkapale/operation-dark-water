@@ -1,0 +1,5 @@
+pandas
+keplergl
+deltalake
+fsspec
+minio
